@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-04T15:06:35.846240+00:00",
+ "updated": "2026-12-04T22:38:29.739348+00:00",
  "langs": {
   "en": [
+   {
+    "title": "New NC robocall law offers stronger protections, but tracing scammers remains a challenge",
+    "source": "WLOS",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLXJ4V3Axd3lxbmE3SEdnQXZXNHFtVFVjZkpwTlI1V01TeXpxNXZKc2VoSHg2al9yWnktZWd6MDZEUEpaaWNxUU1mSW9YbXNSM2N0bHhueEw1UDd4WnRKNlU5dWJGYjNhRkJfU1BLN0FLa04tc1lPN09jQ1F4SGI3UEhIOFdpc3Q3NHVvVjlJNWNUYnBuX0N0NXhzMFZxY080V1BPMlRydUgtc2otZ3VWSGFOT0ZOOVl6N1JKRUdFeDU?oc=5",
+    "published": "2026-12-04T21:40:18+00:00"
+   },
+   {
+    "title": "Williamson County Schools warning of scam targeting district residents",
+    "source": "WSMV",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVE5rT0pHb0ctOXNibm5hTWlFeVZOSUk1RWJYb3p4MjFkRW9ydm5pbXEtNEhxRFhkNG5PWElyNDlOYmxNNXlDaE5WakVjcmJ2ck92U3RBMW5kMmFiYlFsS3U0SmxWQ1VvQlRhQU05T1BGeDRtR3RuY0RpeE5SZWlZcDNhZVl3WE1CaVFINFFUZUxIVVVrUUhDR0VGV3l4b1l3QWc?oc=5",
+    "published": "2026-12-04T20:05:00+00:00"
+   },
+   {
+    "title": "FBI warns of scammers targeting holiday shoppers",
+    "source": "FOX19 | Cincinnati",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMGw1N1ZyMzdVT2wyMlk0VVJVLXBBbkZGMVd0ajlHZ0NVeEQ5d09sUm1VcjBqOE45OVhQb2xHeGtKS3VITjdGMTRFaXpRcmV3NTZmRzg1UkhoVmxlX3czdV9FUWlQYm51T05zMWZ0cEJnVjJJLWEyQ21iZEwzTld1SWRod0lOUQ?oc=5",
+    "published": "2026-12-04T20:03:00+00:00"
+   },
+   {
+    "title": "Authorities warn Iowans about phone scam where callers pose as law officers",
+    "source": "KCCI",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaFdZQ0t5QjJyRWc1WkFXWldFdURqRG5fWVEtZUNjMFAyYkVpYVpTOFRfREVPTDV6ejItMmlhQ2FlMGFDbk5MbjBUZTZMNFZRQ2I0dHU1cVpPNHRiNllabVdScFIycU00UUQtU2N4TlBhMC0xTXB6SnZaQVJoRThkNTBJNHlMamV6cm1MNUFmcS1NU1JFVUVrMWhDNDJCeGppN19lYk81cVA2LUJybE8tYlhpOA?oc=5",
+    "published": "2026-12-04T17:37:00+00:00"
+   },
    {
     "title": "Caldwell County warns of scammers posing as its sheriff’s deputies",
     "source": "KTTN",
@@ -49,38 +73,56 @@
     "source": "FOX 2",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV3dpS1lXUy1JRUJGci1tYzl1TFpuaW5EQ0Q5TzNOZzFnME1UQkhHZ1NkMDQxTUM4M0RzSFJvWnpKb3lRbklseHlWSlVPVFhSRnNIeVJDcml0ZnY3X0JSa1Q0ZGF6cHhTVVVJMm5rX2pHcGlnd1ZzUmJ6MVVwemhscFZ4d0lmc01ETXfSAY8BQVVfeXFMTlhiNjE2dzJFSDVObDFGOGV5VmFteWJGNzNlUHV0ZjVGdnhvVUxXbllPVFlmZ2EyU0Z4dGlvMURndnRDM1lQTkNITzZBVFdhbjlJQkxiX2lpWHpqeDJMS2N1Q3hHS2RBdGswZGVNaW9ZYW5rUXM1Y1E3bWpFdmRhS09YQkxUbUgxTlJkTjdVVXM?oc=5",
     "published": "2026-12-03T18:37:19+00:00"
-   },
-   {
-    "title": "Scammers spoofing FBI phone numbers to target Blair County residents, Sheriff warns",
-    "source": "WTAJ",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUjdZbG1DNU5VTjVNaVBJVWVyamRZSkhNR3loYmc5cWttYmZCM3M4WGZCd2t4M2FOV3VqdTRYbklJdUYySTZFQkFWX3VXam1QMS00bUZGQll4cGZMamdKNEFTQ2QxR3hEZFZXYS1aWTNralVuTU5RUGtSZHkxWVJSTF9PdjhkeW9sVG9QLVI2Z1FLNVZJdTdwQ1ZNX2Q0ajd1Qm9aV0JRUVg1UkkxRHlrcEJZNUNZbVdadnI2MtIBwgFBVV95cUxPMzRMQlNlVXJpNmtnMTlLUzdsRVFYZGlYZGFPdW9ZX3BiZFVPNUx2NXhfbXhoM0JuSXhrNlF0M29FVktZVnlMbGZseWx3UWpwS2U4TDV0UmJZa0g1RXNoeFFMNk5URWhFZHNWNmk3dzJPdUJJTUg4ZnozZGhuVjAwV3hhQlNnRHBrOGVXM3J2Z1R4c1FOR2VBdkpPdTNHaTBjOElqUm8yTXAzZFN1SUtzOGhWcGFaWlFBTG1ESEFtT194Zw?oc=5",
-    "published": "2026-12-03T18:14:04+00:00"
-   },
-   {
-    "title": "Scammers Can Now Deepfake Your Family's Voice to Steal Your Crypto. Here's How to Stop Them",
-    "source": "PCMag",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUU1KTFNiLThnZEVyMkQzNXFDdmNUd3VURFBYX1VXcTF5WGlxRGxCQnVDeUQzX0J4ZHZMOVF1alhhMlkyYV9ld0wyWlRYZjgxTDhYUGhBVGc4SzBfTlloUjVGejJCRkEwd3dPV0t0SEhyaGRLN2Q2ZERSLVRWb2d1Z0plRmxmZ3Zic3ZxVzNRaGg2MXl1SmlyNXlMVUlFY08xcGI2dA?oc=5",
-    "published": "2026-12-03T18:05:55+00:00"
-   },
-   {
-    "title": "Scammers got away with more than $200,000 from Arkansas universities, lawmakers told",
-    "source": "Northwest Arkansas Democrat-Gazette",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYW1qdHd0d1UzcEFSR2d1S2c2SFZiZGlTUk5vWnRPdVNFVWdRZXdiNktMdmZwTG1ZTlZnMTExM0JlZ0pvdFZZN3Joc2JGWkhIaTdBOThxTl9veUItbzVmMXk3cTZ6VFdpTDFIU2pwS0Z4ajdhckpXSXNyRGFGdjYtWmMxOWFDbndXNVgyTHVJNjROUmtGTXZ3?oc=5",
-    "published": "2026-12-03T18:02:00+00:00"
-   },
-   {
-    "title": "Barren County Sheriff’s Office warns of phone scam impersonating officials",
-    "source": "WBKO",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdENLN0R4Q3l4OENSdjFZbkNmaFN4UUFwM1lEMl9OaVQ0aUVJa0Vud2M2UVgzUU1vR2o0ZktFTHNLek52a1FrYkpzLUJhT3dIdjRjUjBpcjhQc3dReXFLOWx3UWt0TEZkS09JbGY5UFNBUFVOd1VYYWFtTGJmelFQNDRIWTVuX1M1Vl9SX2JBYS1maEFReUU3dTZ4eGdrMGdJN3JveEVR?oc=5",
-    "published": "2026-12-03T17:42:00+00:00"
    }
   ],
   "he": [
+   {
+    "title": "מלזיה שוקלת לדחות את תחילת שנת הלימודים בעקבות מבחן שדלף שאילץ יותר מ-400,000 תלמידים לגשת למבחן שוב.",
+    "source": "Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY0tya1oyY1JpdWxmZUZnb3V4ZDZWR19ibjc2YjBTUUxhM1Q3Z29oWHpnUWJPQnlKZG1DbTU5T2dRblE2UXVKUzRXSjZ0TVZiNWc2STc3UU5DbVE2RU55clFSZlA2dVBTb0VTVGM2VEdIeHhPSzVjZU1yd3BBWmRQNVQxYUd3cVJKc1lNWE9fWmtXNTZkdzdHYWpKQXdZb1JKZkVEaFRtY2hOOFJVT2d5dVdWdnhHUWhEVVNN?oc=5",
+    "published": "2026-12-04T22:28:09+00:00"
+   },
+   {
+    "title": "מכשירים דיגיטליים במעלה הזרם",
+    "source": "Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KTUZfNlB6VzZ6WVg2bGFmVXV4VXFqWmc0eFNBeHJjR2NvcDVzZE1ubkVBUmV5eW00eW1KOUFQOVVDNmM5MVNsejNkckxXbldzeWdmS0xEVVdNb2pl?oc=5",
+    "published": "2026-12-04T21:16:06+00:00"
+   },
+   {
+    "title": "קובה מגנה את הפגיעה במרחב האווירי של הוואנה.",
+    "source": "Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX0Z0N0laNmxPWGQyQ0xVV2dmQTBKbUxfZTNwTDNvbTNFdFdWbTVhYVp0MDN0U2h6d3MwQzluSGhLV0ZfX2pUc2VQT0Vra2pOeld6SlVtTWEyaUhYNExTazU0WHhVRnRqRktZRGh2RVl5bTE3SUpkbUJOdnZ5bERqSg?oc=5",
+    "published": "2026-12-04T18:19:25+00:00"
+   },
+   {
+    "title": "ארה\"ב עלולה לספוג הפסדים גדולים יותר ממה שדווח בפומבי בסכסוך עם איראן.",
+    "source": "Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRnZqTHRTU3Foazk1bVB6VnpuRjIyTzZ6X3NveTl0S2l3cy1acjNnalJHZVZ0RkphUm5jSm9mdEl3VFE0b3lmUHhqeTNKZ3ZrR29hMHZEalQ4WTk4RG13RTUwNHVaUU9taXJhU3Z0M2NkWDRBdnBINUY1V0F5RHAwMzN5WmNDaUhMZ2Z3WQ?oc=5",
+    "published": "2026-12-04T17:31:09+00:00"
+   },
+   {
+    "title": "נהג משאית שהסיע ציוד הפיץ למעלה מ-11,000 הודעות וואטסאפ הונאה ברחבי סינגפור.",
+    "source": "Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdUoxVU9peTNHZi1PdFBfQW1nc2UxamxOb2hPbVFWcHZJdks5Xy10R0xLYXBPSFRfWmpIUWluQU1HNlc0TzRvZHNSWXBxVU5EUWotLXEzMjlISGRyMmdpNmdacG1MRzFZaUxWcHo4QXBzR2NsdVhsVk1VVmJkQUI0ZVdXeHE3dE4wTjlobV91dGE1RlNMSU9MTnpkTHdUVGgwR0NieGNUc0hzWmdTekJhakkwU1o?oc=5",
+    "published": "2026-12-04T17:29:07+00:00"
+   },
    {
     "title": "מכה קשה למטא: פייסבוק ואינסטגרם מעמידות אותה בפני קנס עתק",
     "source": "אייס",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZVXJGODdmNmF1amhkalpaWDgxaE4wUlF0eW1EeHdaaklWZENTN1BXbU5JclNJOTVucVhQYkpsTlNsOWlRbE5ITXpMc0gzMldNa01ibG10eHNlbWlsQkdFcVg1OC0?oc=5",
     "published": "2026-12-04T05:55:00+00:00"
+   },
+   {
+    "title": "חברת החשמל קווי נון שואפת להבטיח אספקת חשמל לכנס ISOM – APEC 2027.",
+    "source": "Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLVpSMzBDdFNoX3Z5SjMxeE5ITGpmYzlhMk1wcHNiMzJHMVAtNEJfeHRzYlZRdnFIRGF5dEJvckJxYV9CYi1BeHpQbmdkaTcwalZ6X1BQNmJJUDNvQ3JvTEdabjE1amt0cDJGOE5fM2xnaHBFaTdmV3hoeloxUjJDdzZka3hyVUlzYzJDUkI5UWZjaVd5OW1OSjZ4N21BSHFn?oc=5",
+    "published": "2026-12-04T03:39:44+00:00"
+   },
+   {
+    "title": "גוגל מרחיבה את ההגנה באנדרואיד: כלים חדשים נגד הונאות והתחזות -",
+    "source": "אנשים ומחשבים",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XSlpzSC1yZ3JxcEdCRGF2dWEwYjBsTUtWZkxpT1VMRHRxVGZzNDhOZVBWcVNuSGhnbEFuNVNrRlg5SzRWa0tFOXgxTW9yZw?oc=5",
+    "published": "2026-12-03T15:38:44+00:00"
    },
    {
     "title": "נפילת הביטקוין ותרחיש האימה של הבנקים: מה יקרה ביום שבו לא נוכל לדעת למי שייך הכסף?",
@@ -89,67 +131,55 @@
     "published": "2026-12-03T14:38:00+00:00"
    },
    {
-    "title": "עוקץ ה-AI: מי מתחזה למגישי טלוויזיה כדי למכור תוספי תזונה?",
-    "source": "רשת 13",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yOHJJX2x3dk9ZTzBfUVRXaENuYnVtbnBtYTdIWTZTYzBlcVprbUZSbUZtMGVyRlpyWHFFWWlIN0p1SVBRRkVZdzJtVEZFSGxoNjY4V01mNHEtTkVuNVhTTWFmMXhPZw?oc=5",
-    "published": "2026-12-02T19:49:23+00:00"
+    "title": "הונאות מקוונות: מה עובדים יכולים לעשות כדי להגן על חשבונותיהם ולקבל את כספם בחזרה?",
+    "source": "Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMElxekVHdHVKV3praXNOR1lhaWZiSmZuOWd6dHBGd0ViRDBESU9zVWo2SUtBU252c1RtRmFRaUZzWnpzVmtUR01GQkYyUkN1MHI1V0JYY1dqeGlLd2M4SDdqYUhtM1UxTzFXZGhPUWxISG54dUNOTzAxT2M3VnlsRTRrQjhCaHJTWjU4QWN6aGdDR3hhTVlsd1VfcmhzekJEV1ZaZzY1TQ?oc=5",
+    "published": "2026-12-03T13:20:26+00:00"
    },
    {
-    "title": "רשות ניירות ערך: היזהרו מהונאות הרצת מניות בקבוצות וואטסאפ -",
-    "source": "אנשים ומחשבים",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RdlpuVE93UDRpTlpGb0ZIZ3pRaXlwNVdPOEw4cklPZUhzNWZLTllTN2c1ckV5QjZqQ2RJUkIwSjR1NU9BVEpIY19tbmNmZw?oc=5",
-    "published": "2026-12-02T17:03:08+00:00"
+    "title": "האינטרנט של וייטנאם משתנה לנוכח גל הבינה המלאכותית.",
+    "source": "Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10MFQ1V3AxZ0QyZk9uNmNrY1BYN2dTWlBVN2VXZXZ4SjBGblVhRUhXVUdqNGdIbnVzbk41YTdUZVNmYXNSVk9mdWtxQjR5ZXZjOEVmd3NYNmpYcnRadHpyNW81ZG0zc1hwYy1KaDh5M0Eya3VJdm5CMzhzS0NBUQ?oc=5",
+    "published": "2026-12-03T12:46:56+00:00"
    },
    {
-    "title": "אזהרה חמורה: אל תמסרו את מספר הטלפון שלכם - גם לא בסופר",
-    "source": "מעריב",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfb0dubVl6SHhhc1dwQzk5RXJOeTlpMnF6QVRkTjFNSTBRRHFlU3FibEFnajNCcVRlWU02eUpyT2hubTllaEp6aUM3ZWpDdlV6SlJ0bVB4ZkNoVTI5V0tka3lxZw?oc=5",
-    "published": "2026-12-02T15:22:28+00:00"
-   },
-   {
-    "title": "חשד לעוקץ: בעל התפקיד שהופיע בצוואות הקשישות שנפטרו בבית האבות | היום",
-    "source": "היום",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QckVNYXlsZmtUUk5MSlF2REtKN3NwX0hJWk9rYXZadlNSSDh2TkZZU2taSE1nOWJKanBvVjFGY2NwRnhCcjZRRWdTYWlnUlRXYUU4RFl6dl9VdGtYT3BuWG5kZGxTZm1x?oc=5",
-    "published": "2026-12-02T14:14:47+00:00"
-   },
-   {
-    "title": "חשד לזיוף צוואות של קשישות עריריות בבית אבות בגוש דן: חמישה עוכבו לחקירה",
-    "source": "אמס",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82azg2YTF2ZnpLYjRQcGF6VUVoNE14LUQ2dlQ3eDRmbHBkQUN6RFk3OHlxSi1FdlZWNHpkSGJueF9mcWZFYzlHalRjeGVVUQ?oc=5",
-    "published": "2026-12-02T14:10:43+00:00"
-   },
-   {
-    "title": "חשד להונאת ענק בבית אבות: זייפו צוואות של קשישות עריריות",
-    "source": "מקור ראשון",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxbURmbE1SWk9rZnJYdlcySENNRUMzTXJHQVZDZE8yTEZpOXBiS21lTlNFQmg2QXdlbDRnWjFCeGthdTRnZ0ZNaVB1UHpidExXZ0lkalFDTGR6SjJycHE0?oc=5",
-    "published": "2026-12-02T11:56:52+00:00"
-   },
-   {
-    "title": "עוקץ המניות שמפיל ישראלים: הפסדים של עד מיליון שקל למשקיע",
-    "source": "ice (אייס)",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jM1FJb2FmQ3EwM1d0NHVpQ1dQekRGVnlnMllYS0F3SjhhTDNWTmZCazZlazBfTkdoZVZCSzNkTk5xZGRaYmdmNVBxT0hVRWxaVW8xZ0VBekxQcTkyRGFF?oc=5",
-    "published": "2026-12-01T20:15:00+00:00"
-   },
-   {
-    "title": "רוברט פטינסון שודד בנק בחמש דקות במותחן חדש של נטפליקס",
-    "source": "Gadgety",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jWDJzYzBNcEphbU42TndtdWo4LWNjYWJPMkotZ2N2VWNxYUprTGNOcFEyZ2djakw5ZGhXMmF0bXNVWUltXzJ3UkdYb05ONlBEM0RTX0IybXFWbl9sU3ZmT3VtX2MwUlZxMGc?oc=5",
-    "published": "2026-12-01T16:41:15+00:00"
-   },
-   {
-    "title": "הפסדים של עד מיליון ש': רשות ני\"ע מזהירה מפני גל הונאות בוואטסאפ",
-    "source": "גלובס",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YWkQ5T3gtZDh6UlJkUldfLXJneWI3cDluT29jZENHemFfSDdYc28xTXdtZ3pqNEp5TmtrRC00UTZRUWdWU1Eta19NclB5dmxTMkFGTEhSSmZhVTI1WGw1S0hzTnlUX25X?oc=5",
-    "published": "2026-12-01T16:40:10+00:00"
-   },
-   {
-    "title": "מיליון שקל נמחקו: עוקץ ההשקעות החדש בוואטסאפ",
-    "source": "כיכר השבת",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOG42dnBUb1ZIMjQyUE4zSENLTlY5OTcwRGZTVWZoY1BHUUV3a05SUUFteENGYTRZUktaVnE0bG1vamhuRldleHRPdFN0QV92TU5LSU1uTU5kWDhaZHFSR2gtcU9YMGRvVm90bXRMTkJnRGhxYlJUMld3QTFTa0tqcmxmQ2RzUQ?oc=5",
-    "published": "2026-12-01T16:02:50+00:00"
+    "title": "\"מגן\" המגן על עובדים מפני חדשות כזב באינטרנט.",
+    "source": "Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbGFTMXBrU1RITWFzdlFneUFKYklRVE5TNldTZ3czcWlxUC1VMTN6UEYtR3FWZ0FjM0xQWVpkcG5OQWJfU2NzZThELWhwYlJmSWlhSjc4XzhaT0RnMU11Q042YnFjYnlWQTVxdURrVGtQZVRyanZfcGZRdk4wekJud0F4djl3ajdwQlJlUjhB?oc=5",
+    "published": "2026-12-03T08:00:00+00:00"
    }
   ],
   "ru": [
+   {
+    "title": "Эксперт назвал три признака мошенничества с билетами на концерты и спектакли",
+    "source": "s-vedomosti.ru",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTC1mb3MxVnB4dEFacHViZkVCc0RyNlBZNHBRamlyM2Z4YUlXd2NXT1dXUFVLMUFrVEl2ZEM2WHRLOW03ZTd3U01qOWllU0gzNUVPQlFXbUNadWxmTnJUUzB1NUVwdTdyc3F1ZENjR2w4b0R2bHNudXhnNVpnOG5meVE5QWs2a0t4MU9VY3JyZWhFZWI0MGhIMUszdk80LTVDcFpMbW5R?oc=5",
+    "published": "2026-12-04T16:00:00+00:00"
+   },
+   {
+    "title": "У Tabletki.ua произошла утечка данных: чем это опасно для пользователей",
+    "source": "ТСН",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVTJSb2JHR3MtVElOODRDVFNvY1lkOV84YUtQSEhSR3pMQ0pER1FrQUl3b2Vmc0ljeUFabzVkOVczTzBfdXNMVG9tUndwWm9oQkNRTmtpM0hQQlNqWUxVVXlWRkwyd1BZZWpZRDVvOWZWeGpnRWl6b3d1ZGVvbHAySFhmclA2T2V3XzYtNWk2UXpnZl9aRGNybmFhZGpjemhraXpNU015OXJTYVl5VGJqTkZB0gG3AUFVX3lxTE5aTHNBWUtDaHdHRW5aU1lqNXZ4OThpZ2ZwQm1SOWZ2QXpGTmNkSTVwX1RGQmMtaFd3YS05UEdodC0xTDlXc2R3dEs3QXBKQUlPdkQ2dndXMkNsbVJFYzY0cGliWUtoWEpqd1drNmdBczlaMDdZRmFxaFFSN1RCVG1wbzRHQ1A5RFJoVk5pZ3pVMmZRX3VUNjM4V2ExOENKd2ZCNmR3Ni1MeWdpajhQUTZxMjJuQnh1bw?oc=5",
+    "published": "2026-12-04T15:52:06+00:00"
+   },
+   {
+    "title": "В Екатеринбурге Андрей Сиденко назвал фразы мошенников в переписке с детьми",
+    "source": "Newsroom24",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xVHNQV251UzNKLXhhQjZiU2kzaW45azgzRVBZRWdKZzJRMWFiaDVfRWF0UTl3RW96OHFibTVjOFE3ZXZhMGNCa3pBcFByTU9lLTNoQU5ySjhZQUJPTUF3UkY2d1RtMlgwc1FKVmJjUUE?oc=5",
+    "published": "2026-12-04T15:41:14+00:00"
+   },
+   {
+    "title": "Смолян предупредили о мошеннических СМС от имени «Мои Документы»",
+    "source": "Techora.ru",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbl9BNnhqdkkydk9XZW1RQ1E3d0JmdHJ1dmhMVTZlTGtIWDhFeThSXzNHU2RWZF9hWTMtR1BFUmlKT2FrLWZORjMtS1QzY2hvM1h1X0NDMUhSY013R0hZYUpzQjZuMjJobHJXeC1sd19CX0pmakF2Y3NBTWM5QmdxeEdOUnl2WVky?oc=5",
+    "published": "2026-12-04T15:25:36+00:00"
+   },
+   {
+    "title": "В Ноябрьске из-за VPN женщина потеряла 26 тыс., оформили кредиты на 350 тыс.",
+    "source": "Techora.ru",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13eElqN0RiLXRNTUQzekZESFVFcU5ndmF2WktjcU5xNlR5cjItbV9ER2dkeFR6YTZsWHpxUUhpaWRXcndORkVHTktORm0wa3JIbHVEUTRISUFBN3lwZE4xdGxuWkU1SXZOdWlrd1BQUEgwektQVTRJ?oc=5",
+    "published": "2026-12-04T13:39:21+00:00"
+   },
    {
     "title": "Активизировались мошенники, выманивающие СМС‑коды",
     "source": "Новозыбков.SU",
@@ -163,10 +193,10 @@
     "published": "2026-12-04T10:47:28+00:00"
    },
    {
-    "title": "Более 600 случаев интернет-мошенничества зарегистрировали в Атырауской области с начала года",
-    "source": "ATPress.kz",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNDh4LXVmZTBGMmI4MGFwUHpwQ2h4WWtfQUNldGlkSzB4S1ZlU0hxOWx3V1hLMDlLbnl0WU1TNVZLZ0VHck5ua1VZamhUZEZEOVRSd09COExRRzJvWnJUcy1kMld6NE00V3RIdG5jTWl1Umw5aU42SmFmT243V01UbnZDRWlOVWZBTlNpR0NUdllkOEZVcWszbGluSml1eUFtbWc3U3NMNVVQbzBaR2ttS2M3aFd0ZDRQQ3o5RnhoVFQyYkN1MXFXZ2c1YUM?oc=5",
-    "published": "2026-12-04T09:42:42+00:00"
+    "title": "В МВД рассказали, какие данные нельзя сообщать посторонним",
+    "source": "Европейско-Азиатские Новости",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOGpCaXBDa1U3QTdpYVBJeEItQklXQnh0TWlkYkpLRExZUVlQTE5mUnEtMG90OHNFN291em5pZS01R3c2alZEOFdjWThxWjhxTm9EYmxNSmNCS0JCcFdfOV9ObGNfVzN6dUZnM3J0clBIM0h6WUVMUmFOTHFLTHR0U1dKWnVjdDhKUG5wYmtLQS1ZSHoxWEszYjZEVGxOUjZm?oc=5",
+    "published": "2026-12-04T10:22:50+00:00"
    },
    {
     "title": "17 тысяч сим-карт и семейный подряд. Как салон связи стал поставщиком телефонных мошенников",
@@ -175,61 +205,25 @@
     "published": "2026-12-04T09:31:34+00:00"
    },
    {
+    "title": "Эксперт предупредил, что мошенники могут воспользоваться скриншотами подарочных сертификатов",
+    "source": "RuNews24",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYV8zRG1wZ3hMckZTQnN6eExwUzVLcWRkQjRJeDJOcUFSOUtxQnlNdHh2Z045MXNReHIxdzEtb0RrVlFudF8ySWg2NUxCaFliU05XSVV6bGRjQV9Vd0lPbVhzOTlGdHozLWg0UEd6WDFVM0xkenN3V1VoNGIzMnRSX1FibkdPMEVkUEJ6bGdkUDgxUzZiaGRFSENnVU9qVG0yM1JZaXBOejRWQ1UtWkVFaHQ3UW9sMTA2MXlQc2RFS0d3Z1NnWlZCeHdOOWY2VGZtWUtZ?oc=5",
+    "published": "2026-12-04T09:04:00+00:00"
+   },
+   {
+    "title": "«Государственный VPN» оказался ловушкой: мошенники нашли новый способ добраться до банковских счетов россиян",
+    "source": "www1.ru",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR0RkQXEzclBGQk93c3M5aGRBYlN2WHZiZnM2M2RpaUNiNmQ2dmRpY1FVT3pxVHl4WUJGcVU2Vi1xQlhlR2Q3WVhTTnNHOFRfTktyaGQxV1JONkVqRmNoaUphakZlQmVfeEpGQ0JrVVJxVWU4bWdVc09HbkhBRjR0TTQ1bk9xX2FWNThMbV9qdTJWN3JWQ1B4YWdsWXpSRHZmY2N5SG9sTzJ2UWJ1SFRFMlQtNWpRUEtnQXljYU00QVNCbHFkUDhLeTN0NjBtcG4xN0ZFVUJLNGkxZ1Y30gHiAUFVX3lxTE9GZWstTVFMWUp3R09tb0Y5VTM3QVpWSEQ0emFuNEtBQjVBNmE3aE1seS1xMXUxeUY5VExKTnZEQnpxckJTT3FDakpDZHRBWFZKLUlyYjBoR1RNQmZOWU5LaHBMRWVBaVhHSHVSaTRLQURYQm10Rk5nMHdjcjBzNzBnRFRGQWpzdkRVbDh4MTdWRC03Nm9feGRtU1czMFV5SFlNcmVlVnh0TFJCYmRpLU1Fb3dTdWtXOXc2MDBoUWF4cnk0XzYwbjU2NERTME1IMks3VmJvMUZHOUc5dXl3ZVhmeEE?oc=5",
+    "published": "2026-12-04T08:56:00+00:00"
+   },
+   {
     "title": "В Петербурге изъяли 17 722 сим-карты для телефонных мошенников",
     "source": "ГИПОРТ",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR2t1SEFpSlZKZlU5bVJUSmtTRHQ5U2hwZDlsdk5DNEFER2lVblZQVndEbWlCUVZmQnB2XzN5WFVLMzJUcW1fYlBpUS01d24wbUhfRWJDczUydi1GNGE0c25seHhPcG9NNW1JVWQya1ZGZW9vTEJVdUh4a2d2Rjd0dDRCVTBMM1JXZFVNX0J1XzBJM19KY1FZaVlsamhFUzIxRGVr?oc=5",
     "published": "2026-12-04T08:48:58+00:00"
-   },
-   {
-    "title": "Мошенники заменили СМС-коды на имитацию взлома «Госуслуг»",
-    "source": "Techora.ru",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdUNqVGF6TjJDSERwZ1lpVGtSZ1Q2cVBnOUpXdnJ0U2J3VklDM0ZkdzcxRWNpOTlRUHVOdFh1YmRXSkVqc3laMHVjTUpmUC1uT181YTdoVzJOeldWalBzamo5QnV2SnNYNFRwd3BEZzFlSm95aEtQRW5WNmF2LU1wd0pwdw?oc=5",
-    "published": "2026-12-04T08:35:17+00:00"
-   },
-   {
-    "title": "За 17 тысяч сим-карт считают до трех. Как полиция и ФСБ в Петербурге брали семерых",
-    "source": "47 новостей из Ленинградской области",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42cXEzMjdyZWZMSGlxNmtYMHNhcGJrMlJzRjVuU1RQUEdlaHFLUlZyZzZ2ZkZvTnY3c1o4UjExVGlHcFlXQ1VDZWFPZWhKdFU?oc=5",
-    "published": "2026-12-04T08:14:00+00:00"
-   },
-   {
-    "title": "Мошенники требуют пошлину за зарубежную посылку по телефону",
-    "source": "ГИПОРТ",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWTZUTGgwX0lGUjRLS3huZnBHYkVzeTJLRG1qOFp5eVpOZDNWajEwUjRPSzdCNUQ5QjJoM0piZTBNUW1UQzlLZ1RVMU96eE5NUmhfdjdYY1hSSjNzdTBxbmdIT1NVRDJfdGZvNGNEM1VHYWRCUUdxa0hXMktQYWdwbWxHRDY3dnZ4S3V3eGoxQ2llNU51SHdNY0RhZVhKMVJqcTc5QjdYUGV0dw?oc=5",
-    "published": "2026-12-04T03:00:32+00:00"
-   },
-   {
-    "title": "Операторы возместят ущерб жертвам мошенников, если не выявили номер",
-    "source": "Techora.ru",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNUFpTk1yNlpic2ZMdlJzVWpQaXdqLThhZWpFLXZaVUZJeTgzU0RSR1ZjOEVIWkZVTnA1TTlrcmRMejM4OGl5ZWRieWFlYW1sRGx6V1VQek9PSGFMdGg5Z3VrZEIzSVlwSzBLRTFFNHFyU0VueEpGT3djenFCMUE4R3V0NzJBa3REZnZUS21EcVFnTkVi?oc=5",
-    "published": "2026-12-04T02:23:14+00:00"
-   },
-   {
-    "title": "Мошенники стали красть в соцсетях деньги под видом штрафов ГАИ",
-    "source": "Мойка78.ру",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUlhS19FcEl4RF9Za04wb1lWRGc0Yk1TRkp1RUpobHlLYUNHZjQ0WDg4eE9SWml2SkR0S1hnVERiaTZJejlPb1lqN2hFalV2VDMyVFdPS1RiQTRENnpOZGNvV2EtcTJhQWVCSmRHM3lFNVB6am5qNW1FNzM4bUl2MWRUNWNiZV8xM0lKaXBpeEZ3MWRLdVhSSktwZ2tQTC1MNmptLUg2RGFnbVFs?oc=5",
-    "published": "2026-12-03T20:28:41+00:00"
-   },
-   {
-    "title": "Мошенники начали использовать для кражи данных родительские эмоции",
-    "source": "radio1.ru",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaVdyaEZvYUxlOUFkYVF0TU9ReFVCdW04S3VUc2V3WTRkdjJoemhOVWhIeVpYQTdWeHg4RmhPWlBUT1pVWk94UmFRQ1B2WW02Y2JxRHJ1ZmpmSmJTWEc2anVJV0xXMm4tMmRVd3pMUUFOZ2gwOXlpRXltOUFYSDMxdXRUNG12NXMzdHhsd2dHY2QyRHc0c3FvYWlrYUpOWTVFSUhnMFFB?oc=5",
-    "published": "2026-12-03T19:56:47+00:00"
-   },
-   {
-    "title": "Юрист предупредил о мошеннических схемах в преддверии Нового года",
-    "source": "ВФокусе Mail",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNkU2YUJpSWVfRm5VelFoQVV3a2M5ZHFXUmNWMGVIbXp5QkVwYjVrcUxRZHNnWDNwQjdsb3RRQkowZkVsd0U2TVJyWjFSZVJDY0FvbHo1emMxNGRpM0MxczBkZHRxd0NTSXV0RHpTWWtMemJfWGljODVoWUNEMkJ2ZGRnZkFZLWJYN09LcHpySVB0S0h5LUlNWVVqMEFGRmlJVUVkMzNmREhWTnN6VDlzZQ?oc=5",
-    "published": "2026-12-03T19:54:45+00:00"
    }
   ],
   "ar": [
-   {
-    "title": "وصلك إنذار بفصل الإنترنت؟ \"أوجيرو\" تكشف عملية احتيال تستهدف اللبنانيين!",
-    "source": "Lebanon ON",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PUE5QcWtsWTlIaFppa1hzWFZTTGtvdEticExRQXZUa195WDhsaHlSZHZlXzhTNHljazFYODQ3NURJb0RldWRSSU54dHRqZw?oc=5",
-    "published": "2026-12-04T14:05:01+00:00"
-   },
    {
     "title": "رسالة على هاتفك قد تكلّفك الكثير… و\"أوجيرو\" تحذّر",
     "source": "Lebanon Debate",
@@ -251,7 +245,7 @@
    {
     "title": "حيلة الصفحة الوهمية.. اعترافات مثيرة لمتهم بالنصب على متابعيه",
     "source": "اليوم السابع",
-    "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxPbmFfdFFFVTQyOFhwYmdxSXVNTVZrdEU3Z2FWamNKNnVVZy1BSFJUejkzYXpmOVR3V1JJUG9jSzZqbkpwVTZ5Wk80M0RiSHBnVmdheVNYVDJlZVdlMEdtTmg5eHJwSlIteTJreXg1TjZVNkM3WmRmcndYTFhUTGdOV0dFVG9Kd0c5WGRRUGd6Wl8wV3VUa0h1NkpjMHVhdTdXUjNaMzZCd3F2b3A2cmZpMkxqU1NRcWZsdnVidFpBOC1lZDZkZXYtcEE5ZTR0RF9BV19tRmVoY2Q3al9lT3RqZVY5MmxmV2ZYakoxdlh4dHJ4V2lGeTF0Ui1jak5hT0YzZEhxQzRlbHd6dHVVd0h4Q1dWTDVfelNISXNiVkJWNmx2NXplNFhzX21jNHVPNzJBbTVnQUJfMXRHOERVZGdlaFdxQlpKcnZ4WWMwVWtQLTctVlJUVUJKV3d1ZWtvVjFRMjNkNE9naEJTWnFPWGxhWXJZT1NaNlBOWGk5eWVUd3dlVHlXUjM3Y0N5RjlRaE5HdFRzTUNqOGlEdjlzWExiMHlRc1VoSC1NalR2eGpxX0RRMzJsc1AxTHVZT0FWTHhTWUs1UW1WMXRYMWRkRXk2cURZTWhkRXVBbkd5VWQ3ZjBZT3Rnb2c5RmNvZWduRGlxYjFJM19DOHFCbkhR?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxPbmFfdFFFVTQyOFhwYmdxSXVNTVZrdEU3Z2FWamNKNnVVZy1BSFJUejkzYXpmOVR3V1JJUG9jSzZqbkpwVTZ5Wk80M0RiSHBnVmdheVNYVDJlZVdlMEdtTmg5eHJwSlIteTJreXg1TjZVNkM3WmRmcndYTFhUTGdOV0dFVG9Kd0c5WGRRUGd6Wl8wV3VUa0h1NkpjMHVhdTdXUjNaMzZCd3F2b3A2cmZpMkxqU1NRcWZsdnVidFpBOC1lZDZkZXYtcEE5ZTR0RF9BV19tRmVoY2Q3al9lT3RqZVY5MmxmV2ZYakoxdlh4dHJ4V2lGeTF0Ui1jak5hT0YzZEhxQzRlbHd6dHVVd0h4Q1dWTDVfelNISXNiVkJWNmx2NXplNFhzX21jNHVPNzJBbTVnQUJfMXRHOERVZGdlaFdxQlpKcnZ4WWMwVWtQLTctVlJUVUJKV3d1ZWtvVjFRMjNkNE9naEJTWnFPWGxhWXJZT1NaNlBOWGk5eWVUd3dlVHlXUjM3Y0N5RjlRaE5HdFRzTUNqOGlEdjlzWExiMHlRc1VoSC1NalR2eGpxX0RRMzJsc1AxTHVZT0FWTHhTWUs1UW1WMXRYMWRkRXk2cURZTWhkRXVBbkd5VWQ3ZjBZT3Rnb2c5RmNvZWduRGlxYjFJM19DOHFCbkhR0gH3A0FVX3lxTFBZME1KZTN3VWdlSW0tQ2VVcFNBbXZPVUpzMWUyc0ZiTDk0WkwwdHhzeFBqdGtzQnNNc05KRENLQXhRR3JoVHdjcm5ZTUVkZllIV3B3ZHdWaVAyRmR4aUx2YzM2YTBodHBSOXNfZUxkdGRWVnozaG1rNDFVaFdxOFJfV2Ewc3ZUTkkwa2dFZ1pld0VoUUZzM2tZY0ZxSkZXN24zVzRmei11M19zZktmR3Q4ZHhkXy1LUDRBRzVuZ2plZnhtaUk3YjZQME9oUC1UMEdiOWFjajVPQ2hSR0hLRDZqVUl3aTg2bXU1MGsyaUUzZTZzSURkTHhkUG04Wm5FOUpoVEhYd0tjVHNpcWVRdXZYTldTSDFJMy1TX1o1d1h2TWdGM1R5eGZrazd1OUdSOGtIVEd6M2VhcExtWTZhMk0tZ3Z5aUhyMGszNmRuTkdLQUFSYThkeElla1pVWUVrZnBGYm5TNFA1TGlua0U2cENVTmhvY1F0SE1MamIyVzVTeW4tOEo1dDhER1dvMW1KLUJaVWY2R2dQXzV2R1JSeXo2MUN0a0pOdlRJOFhxUUVJN3FPZVJqSzlGOFpVUS1NYkhHeXhLNmZwOWRIemJhZXZtS25XZ3duajhVck1McTIyYnd2b0pEUGxMNE51ZmdkR2ZFc3JiM01r?oc=5",
     "published": "2026-12-04T01:00:00+00:00"
    },
    {
@@ -283,6 +277,12 @@
     "source": "الشعب أونلاين",
     "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPU2RZd3BmMVdEaG1LcVA0aDVmbkN4dWhsdjE4enFJcEx1ZUFhaWtlbHFzejh1VV9CbHZkWWtLeXcyb0t1cmhjZTVqaUpqQlBNRE1qanZTRHVEYnFKcm40NGVJTUd4RG5uMFpUcUpka0Q5Wnpia1lxZlBrRE45Q08wNVlmX2pTWFNfNk5nSnotOFBhc00xdS0xNE5HdVRXOGQ3Y2RuRzB6UlF6TFU4SFFkaTBBbG5LVENhY0FOa091bVNBOXBXMHpUbU45YnFEZy1haV9iaGs1aURUUW5acWxqZDNfb2kxOUlRVWZ0S1JPYmhBWWs3RXFMa2ozX09aekJuU1BLcklnRHc5dTdxWWY4bldfYzhCQkdiYWhFM3BacUpFRzhrVktKWjZvWXo1SzRONE5DdTJKd2lQQWNaYWRpNm04ZXRBWVg2MnpDMFZNMA?oc=5",
     "published": "2026-12-03T13:18:20+00:00"
+   },
+   {
+    "title": "يستخدمان 162 شريحة.. توقيف مشتبهين يحتالان باسم بريد الجزائر",
+    "source": "Awras",
+    "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPWVRLaXJvc3F6dVBqYVJfVnFsbjAwOXNURldadjZ1c0VmTmJPbmYyS2JjMWNveVZ1VF8xX0ZvLUZuX2JySm5Iam1UdEpndU5pUHVjMFNvMUF0cEs5RXJ5SzI4d0l6bF9TbVRPSkpFMmxhTmZTNUdteEpHa0tielNTbFNqMUZ5M0lYRm5Pc1hVei1WX29HRGNFUUV4MTI0YW1fczhGUHJ6X2o2OWpqNDV2MjBMVzNSU3lnTVAyMS1kZmQ1UkluU2gyWXZ1WlRmcVY4ZnlrdDFsMjBNWk1oU0I5ZkxucFR4dUdMMVVIWjlaVUF0RExialYyZ2tOb2w5UnZYa0xKQ0I5V00tdXNtZUVkakZXUkVBS09ZeVBmM1BxZXp2blY1TVV4cUlMM3Nob21raEZMNnJjdnBQdXJEM0E?oc=5",
+    "published": "2026-12-03T12:31:29+00:00"
    },
    {
     "title": "جوجل تطلق مزايا أمنية لهواتف أندرويد لمواجهة المكالمات المزيفة",
