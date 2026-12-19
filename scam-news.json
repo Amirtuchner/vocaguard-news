@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:43:47.280878+00:00",
+ "updated": "2026-12-19T09:28:10.431844+00:00",
  "langs": {
   "en": [
    {
@@ -58,7 +58,7 @@
    },
    {
     "title": "FBI warns of scammers posing as agents to steal from fraud victims twice",
-    "source": "KSL",
+    "source": "KSL News",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTWZMLTNFMVFtMWhaU293NGNnNzRfZGMyVjlhaEVxSHdmZkRwdGZ3LWlQUXBwUlBDWF9sSGdwOExlZXdwZmNLQzlPcGdtMTAzbzlSN29zZXlBd2VKX2lYM0JuakpWLVE3bmRDZi0wX1NGWERlVWJJWVVJYjlkemhLR3BtdGwzdFZhakVjQkFMZmNkQ2lCbnJCV0x5VjlwUzhwdld2T1B2QTRETGtseWc?oc=5",
     "published": "2026-12-18T04:45:00+00:00"
    },
@@ -151,6 +151,18 @@
   ],
   "ru": [
    {
+    "title": "Ульяновец предстанет перед судом за организацию узлов связи телефонных мошенников",
+    "source": "Улпресса - все новости Ульяновска",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNczlBLU5aSzdtTDlzX24zZVlYSUdoSWV2eTUzYjlNMFo3alV2X2pjd0ZVQUtJNEJiQlFNVWd5UFhrMzJpSTlGT20zN0xlTnhNd0VjTHFudUZPM21wVnhzQWZJSGt6U3U2akk2aEQtektzT1RHcU9pR0FHRHIyWkZTdnZhaHN1OFFHaEkxUG5McGFINEpZWjFSZEhvS0ZCUTkzZW9PQUgwSmJBUUg5RVMxd0psLV96RW9UTWfSAcIBQVVfeXFMUEU0Ykk2MXJyczREczJWaW0yOG9nQllMVWRBQkV0Y2NPc0ZTMUVHOW9uX3Q5WVVtejcwenpKMm43Unl5WnI0Uk5oY2JkbHhsUUtBT2N5NlA1eWE2UVRTR0RzQldNRHBaS3Z0LVh3MzhreXI5OXQ4d3I2NldncDczTGZiSXQwM0U1ZGlmeXNiT0gxS2xRaFlQVGtNdVdkZkpHV2xiVzUtNnlIQlB2dWhKbmtVTGVYOEN5X2ZCZ2lFdmkzM2c?oc=5",
+    "published": "2026-12-19T08:59:12+00:00"
+   },
+   {
+    "title": "МОШЕННИЧЕСТВО: Мошенницы, выдававшие себя за продавщиц, украли мобильный телефон из дома пожилой женщины и совершили покупки на сумму 21 000 реалов в Паранагуа.",
+    "source": "Folha do Litoral",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPT0lvU1p2MlJnZ0ZtenBzMVRmeHpiZGU4ZVQtZXNBME9makpybG5tajFIcEhkX3gwZE84dXZxeXB5VzlURFdjNEtKSVc1WnlvN3gtU1laWVRaUWdOQjVNLXVuT1E0enBwVWtHRmw2NW9jOVZjVDlHTjZBUktnaXR4djFfaVJkNXljMmM0U0dNUUFOLVVaUkllbjRNUGpfZ190SEVfMU54U2s1X2N6UHhNeThfSndUU0RMZk5UUU9JcVd6Zl9SOE5NWG0xOVgzcTZERjVkdGs3bWVxRUVXQnBxUkwxVmdaRmhEWW9RWjZPTlJQTHZuZnc?oc=5",
+    "published": "2026-12-18T20:59:51+00:00"
+   },
+   {
     "title": "Мошенники взламывают телефоны и грабят мариупольцев приложением подбора прически",
     "source": "Донбасс Сегодня",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYXpzTXh0bFNsbmNPdldERng0TmdLeVVXODhhS1VJaEZMYUlOaDJva1R0VDNRak9iLXdvSlZPdFFmTG1EMUNhZ1FnRkRzTFBReE5NZ3ZXRnpNU3cwZlU4VmI3WmlCa0M1TDNGOUFES2tkWWhMZUVZZ3FWQV81WFZfYlp6Qld1UjlNbHQ4UmpScS1LUVM4RWJjUlJRRDdqaE5EN2g4aUd0TFhtLTBpc2Zv?oc=5",
@@ -161,12 +173,6 @@
     "source": "Правда Гомель",
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWmxPdU1oTzhjZEZ1M2RaX1lkZ05HaVZDbjQ3dGhjZnRudW5tMTlOTDVSWEhma1RSRG9zekZ5RElHdnpZd2VmUnZLTnp1TzdpOS0tOWZwX2oxaWdtNnQzRF82V0t6VGp1U0FadGNGNHcycHJxNWhRR1FTQ25XWTh6YTR4WDVqcFZNWkRjOE1jc25CSUNuNzYyd0t4cHVjenlkYkxRYm9DWDcwMmpZNG04bi15NGxtTFEtcTBxemNuNlVjdlpuTC1QVFFFbTVqSlRSeUh3Zw?oc=5",
     "published": "2026-12-18T17:17:00+00:00"
-   },
-   {
-    "title": "В Мариуполе мошенники списывают деньги через приложения",
-    "source": "https://mrpl.news/",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUk9vSjNkTmhibU0wR1NZZVVnSU1zVjgtTVBORW9iSDNDb2NUY295RVAta2xZQTh3b1dqY1pmNXF1UV9MZHBhakI3NXM1VWZQMktJN1pWMWN1aXJUM0NXX3BjeXhMWjlYLXRCQU9zWHZyS05YZ3NrcmN1WXBES0ZzMVM4ZmoyVHVjX2M4?oc=5",
-    "published": "2026-12-18T13:30:00+00:00"
    },
    {
     "title": "Ваш номер уже слили мошенникам: 4 сигнала, что номер в «чёрных» списках",
@@ -200,7 +206,7 @@
    },
    {
     "title": "Мошенники под видом замены домофона угнали Telegram-канал Эдика Якута",
-    "source": "jurisora.ru",
+    "source": "https://jurisora.ru/",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd2tsUlVZVDIwQ19MMnBaVm8yV29nRVA3cjFrMWxYN29PM2FhOFlZVDY0SWhUSHVpWjNzN0oyaC14TzBKTXVuNi1BS0pORTNyM3dyQjJQZ3ZtX2dMMTNrOEk1N3V3eENMN0JveExrU3pXRE5KMEZTVHREYm9RS2lmX3FNRndEZw?oc=5",
     "published": "2026-12-18T10:51:22+00:00"
    },
@@ -215,12 +221,6 @@
     "source": "Peterburg2.ru",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORk02R0lzMGZHRzljcGo0TmwtaGJGaG93WW1SaEtYRkNmV1M3bUpWbU9zM2YtOG1FeDNDRTZhX19WN1k4ckNjc09QclZnd2RRU00yT1RQVkVjbWg3SHY5VG01YTU5R2xtaWVhZmp1YzRhWnRfZHNIalFldFNSRzIyS1dEQnl2U1hMRFFDTUhDWmpERF90OFJ2aVRzbDZ0UdIBowFBVV95cUxPLUdRMmMzQ2ZfbDducTBpNDlNT09QdXpwcTNlclUyU255VEh1LWJ1aXRydW5iLVZBVm9yQ2tOUUEtMTB0T29BTGVWWVA5RjVTV0QxTG1wTUgtWFYyZktxa0JXN09sMlRVYVBBa3NpakJpeEZLcUlvRmd5NjdCWURWTnd3bDRENXJiUGpZOGZUUjJXYzVEUXNTU1FmWTlaMVlOdjVr?oc=5",
     "published": "2026-12-18T09:19:36+00:00"
-   },
-   {
-    "title": "МВД по РТ предупреждает: Легкие деньги могут обернуться тюремным сроком",
-    "source": "Казанские ведомости",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVW96TWhMUFlTY2lFcVZlRk1IWGRaMjNWSGtLRGlKTzhOUlFDQUFhTU54SDdESGxPek5YN18xb2NSVTFEV0lXeFN1UzltLWNTTEExTGJRM0FZT1psbWRQdUJpa0psRkw3YnhOWUlfT2JRcmQxVk1FX05EVld4SVNKeDNpLXZTSF92bXFFcHUxNFo1ZDVJUVZCUkNwcUhsVDAwc2pn?oc=5",
-    "published": "2026-12-18T07:45:55+00:00"
    }
   ],
   "ar": [
@@ -255,16 +255,16 @@
     "published": "2026-12-18T11:55:23+00:00"
    },
    {
+    "title": "ضبط متهم بالنصب بزعم توفير بيانات عملاء شركات الاتصالات في أكتوبر",
+    "source": "اليوم السابع",
+    "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxQWVp3cU9RU1ZwelJ6bGtNRnUwenprOEozTGZJLWstOXEyN3dnZUxCMjJra3BWNEJ5WjdFQ216aHlxVkdBYUNldDRnVEs4OWdqYUlmOVRGaV9xSjQ1M3FCZmlZZ1BWdy1WNnY5VFFucVFpdk5GRngzTVp6TERjWlN5eTdPQU9RTmJOWW1tV3dNZTlEN1FUSmtsU29VRnVvWW85STRYYy1xd1A5aDZGR3prN3VVSjhMdXVFZ2VGeDkyUHJtTkVTeGhXSUhmYWxOS2I1RnV4US1jTjd4eHNjSGNFVG1OTzBMWExPWGU1LWRBcERuOHk0NFpqeTRjSEhMMkpoazFWWVN4M01sQjFhUFoxWFp1ZnRkLV9TVEliN1M2WFYydlR6RVl5eGU1VS1yYV9kS0pXSWhSZU9MZ3ZaU2RCMWhCWEVRdElpT2lXbGVjVVlVOEUtcnNqaEE5T2hYX2dZSVppcUp6Vl9iT0xqVG1ReEgwNlBFelIwS3NfM0Y4OXJZN0QwUENsVGdYMHlzQnMzOV83WFV5ZTRXUS1nU3kxNmp3aHB3QXJsSEFabjEyMHA5QWZONGs5WjRKY1J2LUl5OS1QSGh1bno5cS1MWjFGdVlVWTZYX3RrTEplUmFYbzE4Vkx4MmZwSTg4cjlzZ1nSAeoDQVVfeXFMT1BYY1ppWUotMmFBeVI0U0J6cjhLVXZ3UHdYVTlwVzE3N1paRXl2RUpZd0w4dFlmUDFfcXVnMFhWeVQ4U0E5ZXRpTWtMVDhOTnpCaC1MRTZhNlZBTlhDdmtOUzY2WFBiWTZ0bWFXb0FLaDdIeV9hUlk4Q2lSRUtXMUl3emFDUnJNVXF6cXhtXzB1eTRPVFEtV3ZhWVd3Z1Judk5jSGZHQWZkLV9HR084UThRb1dWUjViekxEVmEzVDdLSDlkT2s5TXluY0drWDN2NjBLRzBveVlTcHNCd2tqSEFCVWVodEJzdG55eHpUejRUTHlQaGtrZ1lQc2J6YUJmd1dEd2J0ek5JcGdxZnZnMnFKZ2hiYkJTYnJXQ3JwRWxEQWRydEV3S2lGRDNacWJVTm5kYWRJNUhDMDVwY2hzNFR5aDRPY1ppU1lhVzJVQjFkRTNaNkExdUVOd3JndDFPaExld0FVbkNYOVNmVE9VdzNaSk4xUnF0ZUNxSm9XZmxJQXg0Y19FM2k4eXRTWVJ4cHFtZXpDY01WU2JyNjYyd041eTd0czdfeTd5SU9Ic21vNDFoTU5DZ2hPSlpZbEFfd21Wa1ZCTU0tUk5XWU5keC14N2xJdXV4cDNyUDNrdWdaaC1QZEk5T0plZw?oc=5",
+    "published": "2026-12-18T11:30:00+00:00"
+   },
+   {
     "title": "ضبط دجال بالإسكندرية نصب على المواطنين بزعم العلاج الروحاني",
     "source": "Masrawy",
     "url": "https://news.google.com/rss/articles/CBMimARBVV95cUxNVVVWUkhvZ2JodjJmSW5qYm1FSW50akFZTVZZcTBvNUJvaHZwWWhHVUpZT0VaNnNoSXcyTmNVbjh6LUVoZTVZRzk4NTNCTEd5MTFPbzUxU2x6XzlNcjRiaGp6T2x6WUp3ZTFSWDdHTnh5X2ZBd3dRMWhWTS11eWRQamh6MTl6YmFvampWcm5RWGpFV3I0WHdNckRndzJNczhEQTlLRUZ0MGw1cEF2MmdyNV9YQnpVQnRhQWlyVC11WmdZaURKczZHTEhyOHgyZGRfLVl6RjdpQk9MaFBSb0NJZWFsZmVzMlRtSGZDRU82Z1hCZW9SYk9Ea2RONjdZem1hOC02OWxqejJDdWoxVzc5YjROMVJoTDF4MkdsTHp0MU55WmhSNWhjdnlPdkN2YmtVQkFiOGprOU95a1VxX3BHVjBwclRBNWtMNUlENGZwQTd3RVlUWmJ4N2tEajAzUlBqRnFmRkp2MkZMY3Y0V08wa1Qwekx3b1RIeVU2b2pyRHJVYjg3ZWlfRG9qUmc4eG1EdWZ1akU2RVNfempCR2Vrb1FTNklabENBOW41d21xUWd4SnNkVEFieVozeEVJQmtBMXoyVUR3RWZHeVZzQTZORzZlVGF6MzJlMGJxXzNGZFBFUHhHc0pIOTE2aVFDMVN1SlF5X01hUXNwQUdrZjdpRks2YkxHZjgxdzRHZFBpX0I2bUVoWVRLbtIBngRBVV95cUxOWFhJY01YOGh1eUxJNGFIYzVYWldUMGhsWTJwNWZEVGlGZVlpZ2FDY29yUUgwYkVlWkpaeWpqWVF6amVoWE5kLUNWVVQzNWNBSEk2X1VSS3gteUl5ZXJCVHBRZEkxS2dGdGFwSEhSZDdIWmNoT1A5ZW9LR1JZNEg5SXhRMThvRDNGRjdzNzZ0d1p1eU91d3l0RXlpTjhfdndBYks1RVpkNzl6M3hpZnlsREdFb3RBaGJfamg4eHA1UmNwSm1rT3prOEJremR1bXdia0VpYWl2bGJGVzR1ZlRLV1NEZVpiZkRMd3JtTXVfY2s4cmdNYzN3ajBqbFJZZThfT2JaRldwam9nOGZpRDFjZl80MWxJUms3bGNKNWQ5UER6YUwxb2xXQVp1bDZEMU43T2ZhV2FrNXhtckpjRURFd3FtS2puWU9CX2lHTTduYUlEZmFVZUhOQ3F4Um5yTUpEVUZ0blpSeWpUQVV6UG9MNkoxMzZDRW5KdGphZUxCVndpYktpZEZYUDJUV2RwVHh3QUFaYW9IRGtUYzBpVHE1LXg1WXRZRlZkRHVBYl96OEFldU5hMlpXQTBpVXlfVXRCaW1uV0otRDFyQzh3UHhIOG41c2VCbVFSN3d0N1JCd2xOUTZHVTNzSHd6YnpMeDBEc0RSN3ItTDNmeTVkYmZXYkRkdWZib2hNaVJNMS1WSWEyNUlxNkZrd3FwSldwZw?oc=5",
     "published": "2026-12-18T11:25:06+00:00"
-   },
-   {
-    "title": "هل تلقيت رسالة فوز باليانصيب بشكل غير متوقع؟ احذر من خطر خسارة المال.",
-    "source": "Vietnam.vn",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdElhZVJ4ZnRyUjdfMVBvSEpJak1JTlo3TlFxZGQtXzFMbmxEdXlCbmhpVUtTVURTajg5M3I1dEp4aGNMZ2lWd1JDRWt4ZXc0NGNrV2FSc1pNbjVtZGlwdko4ZENXZTM2MXZzek84Qmxud0pvRzRGTFQ3bUNsUFNjUkxadHo5TEwxZWZMb1Bub2E?oc=5",
-    "published": "2026-12-18T09:58:13+00:00"
    },
    {
     "title": "برمجية خبيثة تستغل 133 ثغرة لاختراق هواتف أندرويد - تليكسبريس",
@@ -279,10 +279,10 @@
     "published": "2026-12-18T07:00:00+00:00"
    },
    {
-    "title": "يستولي على التحويلات ويغلق هاتفه.. حبس متهم بالنصب في تجارة العملات الأجنبية بشبرا الخيمة 4 أيام",
-    "source": "المصري اليوم",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tQ1JZdEdlZWk3V3ljeHRFUlpCbDhXbzZjQ2tlcndRblRVbXdUODEtZjRzVGVONmphMGVPTkxVWkFwcWRRdGl3dEUydGY5RHQ3SGFEQ2Q3a1hSY3lvQXZB?oc=5",
-    "published": "2026-12-17T20:27:00+00:00"
+    "title": "\"وظيفة سهلة، أجر مرتفع\" وفخ سرقة بيانات الباحثين عن عمل.",
+    "source": "Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRnZ6bFNqc0JXc2o5SmhhNHNvXzBDWHdMMFBRS0E3alB0M0NtdENvcTJxNjlRY1diYldHVGtjZldPWUtSZWd3RXhoZjN2d1BnQXIyaXdteEltSmp6T1lLcUFEYnpDVng5RW9qTnBDN2ZBQWw3anRFdUFpcUlVVjMtXzdsTHFrRGxRcF82OG40ODc?oc=5",
+    "published": "2026-12-18T05:37:54+00:00"
    },
    {
     "title": "تنبيه: احذروا من عمليات الاحتيال المالي",
